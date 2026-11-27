@@ -1,5 +1,12 @@
 scoreboard objectives add attributes trigger
 
+execute unless data storage mine_block_random_stat:settings chat_notification run data merge storage mine_block_random_stat:settings {\
+    "chat_notification": true,\
+    "command_feedback_false_on_load": true\
+}
+
+execute if data storage mine_block_random_stat:settings {command_feedback_false_on_load:true} run gamerule send_command_feedback false
+
 data merge storage mine_block_random_stat:data {\
     "attributes" : [\
         "air_drag_modifier",\
@@ -37,7 +44,7 @@ data merge storage mine_block_random_stat:data {\
     ],\
     "ranges":{\
         "air_drag_modifier":{\
-            "min": 0,\
+            "min": 0.25,\
             "max": 64\
         },\
         "armor":{\
@@ -61,11 +68,11 @@ data merge storage mine_block_random_stat:data {\
             "max": 64\
         },\
         "block_break_speed":{\
-            "min": 0,\
+            "min": 0.1,\
             "max": 32\
         },\
         "block_interaction_range":{\
-            "min": 0,\
+            "min": 3,\
             "max": 64\
         },\
         "bounciness":{\
@@ -93,7 +100,7 @@ data merge storage mine_block_random_stat:data {\
             "max": 100\
         },\
         "friction_modifier":{\
-            "min": 0,\
+            "min": 0.25,\
             "max": 64\
         },\
         "gravity":{\
@@ -129,7 +136,7 @@ data merge storage mine_block_random_stat:data {\
             "max": 1\
         },\
         "movement_speed":{\
-            "min": 0,\
+            "min": 0.025,\
             "max": 0.5\
         },\
         "oxygen_bonus":{\

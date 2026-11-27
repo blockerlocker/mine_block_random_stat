@@ -16,7 +16,7 @@ function mine_block_random_stat:zzz/apply_attribute with storage mine_block_rand
 data modify storage mine_block_random_stat:temp all.display_left set compute default float mine_block_random_stat:truncate
 data modify storage mine_block_random_stat:temp all.display_right set compute default float mine_block_random_stat:decimal
 
-function mine_block_random_stat:zzz/notification with storage mine_block_random_stat:temp all
+execute if data storage mine_block_random_stat:settings {chat_notification:true} run function mine_block_random_stat:zzz/notification with storage mine_block_random_stat:temp all
 execute positioned ~ ~.25 ~ summon text_display run function mine_block_random_stat:zzz/text_display with storage mine_block_random_stat:temp all
 
 data remove storage mine_block_random_stat:temp all

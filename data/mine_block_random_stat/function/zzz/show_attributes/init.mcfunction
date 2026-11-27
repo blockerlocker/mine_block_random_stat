@@ -34,3 +34,5 @@ execute store result storage mine_block_random_stat:temp all.sweeping_damage_rat
 execute store result storage mine_block_random_stat:temp all.water_movement_efficiency float 0.001 run attribute @s water_movement_efficiency base get 1000
 
 function mine_block_random_stat:zzz/show_attributes/dialog with storage mine_block_random_stat:temp all
+
+data remove storage mine_block_random_stat:temp all
