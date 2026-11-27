@@ -1,0 +1,1 @@
+execute as @a run function mine_block_random_stat:reset

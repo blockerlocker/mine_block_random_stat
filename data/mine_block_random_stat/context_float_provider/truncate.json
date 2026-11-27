@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:truncate",
+    "input": {
+        "type": "minecraft:storage",
+        "storage": "mine_block_random_stat:temp",
+        "path": "all.value"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "values": [
+        "#blpack:load",
+        "block_actions:load",
+        "iris:setup/load",
+        "mine_block_random_stat:zzz/load"
+    ]
+}

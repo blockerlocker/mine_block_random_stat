@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "A stat randomizes when the player mines a block.",
+    "min_format": [
+      128,
+      2
+    ],
+    "max_format": 128
+  }
+}

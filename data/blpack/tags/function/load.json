@@ -1,0 +1,6 @@
+{
+    "values": [
+        "blpack:main/load",
+        "blpack:mined_block/load"
+    ]
+}

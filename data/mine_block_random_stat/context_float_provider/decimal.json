@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:abs",
+    "input": {
+        "type": "minecraft:truncate",
+        "input": {
+            "type": "minecraft:mul",
+            "inputs": [
+                {
+                    "type": "minecraft:sub",
+                    "left": {
+                        "type": "minecraft:storage",
+                        "storage": "mine_block_random_stat:temp",
+                        "path": "all.value"
+                    },
+                    "right": "mine_block_random_stat:truncate"
+                },
+                1000
+            ]
+        }
+    }
+}

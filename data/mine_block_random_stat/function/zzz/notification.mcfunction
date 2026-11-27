@@ -1,0 +1,1 @@
+$tellraw @s [{text:"Set ",color:yellow},{text:"$(attribute)",color:aqua},{text:" to "},{text:"$(display_left).$(display_right)",color:green}]
