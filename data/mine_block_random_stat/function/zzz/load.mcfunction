@@ -105,7 +105,7 @@ data merge storage mine_block_random_stat:data {\
             "max": 64\
         },\
         "gravity":{\
-            "min": -0.5,\
+            "min": 0,\
             "max": 1\
         },\
         "jump_strength":{\
