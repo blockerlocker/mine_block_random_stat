@@ -1,4 +1,4 @@
-execute if predicate {type:"minecraft:location_check",predicate:{position:{y:{min:336}}}} run damage @s 4 out_of_world
+execute if predicate {type:"minecraft:location_check",predicate:{position:{y:{min:324}}}} run damage @s 4 out_of_world
 
 scoreboard players enable @s attributes
 
