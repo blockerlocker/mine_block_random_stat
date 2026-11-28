@@ -8,6 +8,7 @@ Below are several commands for resetting your stats, and changing settings.
 | Command | Description |
 | --- | --- |
 | `/trigger attributes` | See all of your current attributes. |
+| `/trigger respawn` | Manually kill the player in case they are stuck somewhere. This does not reset stats. |
 | `/function mine_block_random_stat:reset` | Reset all of your stats to their default values. |
 | `/function mine_block_random_stat:reset_all` | Reset all players' stats to their default values. |
 | `/data merge storage mine_block_random_stat:settings {chat_notification:false}` | Disable chat pop-ups. |

@@ -1,4 +1,5 @@
 scoreboard objectives add attributes trigger
+scoreboard objectives add respawn trigger
 
 execute unless data storage mine_block_random_stat:settings chat_notification run data merge storage mine_block_random_stat:settings {\
     "chat_notification": true,\

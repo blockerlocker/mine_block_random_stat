@@ -2,4 +2,8 @@ execute if predicate {type:"minecraft:location_check",predicate:{position:{y:{mi
 
 scoreboard players enable @s attributes
 
-execute as @a[scores={attributes=1..}] run function mine_block_random_stat:zzz/show_attributes/init
+execute as @s[scores={attributes=1..}] run function mine_block_random_stat:zzz/show_attributes/init
+
+scoreboard players enable @s respawn
+kill @s[scores={respawn=1..}]
+scoreboard players reset @s[scores={respawn=1..}] respawn
