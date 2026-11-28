@@ -137,19 +137,19 @@ data merge storage mine_block_random_stat:data {\
         },\
         "movement_speed":{\
             "min": 0.025,\
-            "max": 0.5\
+            "max": 0.3\
         },\
         "oxygen_bonus":{\
             "min": 0,\
             "max": 64\
         },\
         "safe_fall_distance":{\
-            "min": -4,\
+            "min": 0,\
             "max": 16\
         },\
         "scale":{\
             "min": 0.0625,\
-            "max": 4\
+            "max": 2\
         },\
         "sneaking_speed":{\
             "min": 0,\

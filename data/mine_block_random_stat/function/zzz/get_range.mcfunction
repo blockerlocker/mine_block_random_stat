@@ -1,2 +1,2 @@
-$data modify storage mine_block_random_stat:temp all.x set compute default integer {type:mul,inputs:[{type:storage,storage:"mine_block_random_stat:data",path:"ranges.$(attribute).min"},10000]}
-$data modify storage mine_block_random_stat:temp all.y set compute default integer {type:mul,inputs:[{type:storage,storage:"mine_block_random_stat:data",path:"ranges.$(attribute).max"},10000]}
+$data modify storage mine_block_random_stat:temp all.x set compute default integer {type:from_float,input:{type:mul,inputs:[{type:storage,storage:"mine_block_random_stat:data",path:"ranges.$(attribute).min"},10000]}}
+$data modify storage mine_block_random_stat:temp all.y set compute default integer {type:from_float,input:{type:mul,inputs:[{type:storage,storage:"mine_block_random_stat:data",path:"ranges.$(attribute).max"},10000]}}
