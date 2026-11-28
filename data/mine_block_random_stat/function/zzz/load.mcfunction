@@ -45,8 +45,8 @@ data merge storage mine_block_random_stat:data {\
     ],\
     "ranges":{\
         "air_drag_modifier":{\
-            "min": 0.25,\
-            "max": 64\
+            "min": 0,\
+            "max": 32\
         },\
         "armor":{\
             "min": 0,\
@@ -101,7 +101,7 @@ data merge storage mine_block_random_stat:data {\
             "max": 100\
         },\
         "friction_modifier":{\
-            "min": 0.25,\
+            "min": 0,\
             "max": 64\
         },\
         "gravity":{\
