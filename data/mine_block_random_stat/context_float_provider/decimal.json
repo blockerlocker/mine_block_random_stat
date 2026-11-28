@@ -1,9 +1,12 @@
 {
-    "type": "minecraft:sub",
-    "left": {
-        "type": "minecraft:storage",
-        "storage": "mine_block_random_stat:temp",
-        "path": "all.value"
-    },
-    "right": "mine_block_random_stat:truncate"
+    "type": "abs",
+    "input": {
+        "type": "minecraft:sub",
+        "left": {
+            "type": "minecraft:storage",
+            "storage": "mine_block_random_stat:temp",
+            "path": "all.value"
+        },
+        "right": "mine_block_random_stat:truncate"
+    }
 }
